@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "source": "GitHub GraphQL contributionCalendar",
   "days": [
     {
@@ -1464,6 +1464,10 @@
     },
     {
       "date": "2026-12-07",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
       "count": 0
     }
   ],
